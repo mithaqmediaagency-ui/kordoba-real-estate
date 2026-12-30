@@ -4,7 +4,7 @@
 - `index.html` — bilingual Arabic/English landing page
 - `style.css` — responsive black-and-gold design
 - `script.js` — language switcher and mobile navigation
-- `assets/` — supplied brand logo and banner assets
+- `assets/` — supplied brand logo and banner assets, plus a clearly labelled illustrative project image
 
 ## Preview locally
 Open `index.html` in a browser.
@@ -17,4 +17,4 @@ Open `index.html` in a browser.
 5. Deploy.
 
 ## Important before public launch
-This is an initial visual prototype. Project-specific photos, addresses, unit types, prices, legal/company details, and confirmed project descriptions have not been provided, so the cards currently use abstract placeholder visuals and restrained wording. Confirm these details with the company before publishing. The WhatsApp and Facebook links are included as supplied.
+This is an initial visual prototype. The project card photo is illustrative only and is labelled as a demo image; it does not represent any confirmed Kordoba project. Project-specific photos, addresses, unit types, prices, legal/company details, and confirmed project descriptions have not been provided, so the cards currently use abstract placeholder visuals and restrained wording. Confirm these details with the company before publishing. The WhatsApp and Facebook links are included as supplied.
