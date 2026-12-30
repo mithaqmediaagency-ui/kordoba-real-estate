@@ -1,0 +1,7 @@
+.social-float{position:fixed;right:20px;bottom:22px;z-index:30;display:flex;flex-direction:column;gap:10px}
+.social-float a{width:48px;height:48px;display:grid;place-items:center;border-radius:50%;color:#fff;box-shadow:0 4px 16px #0008;transition:transform .2s}
+.social-float a:hover{transform:translateY(-3px)}
+.social-float svg{width:27px;height:27px}
+.social-whatsapp{background:#168b52}
+.social-facebook{background:#1877f2}
+@media(max-width:560px){.social-float{right:12px;bottom:14px}.social-float a{width:44px;height:44px}}

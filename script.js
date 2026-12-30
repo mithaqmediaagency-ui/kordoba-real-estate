@@ -13,7 +13,7 @@ function applyLanguage(language) {
     element.placeholder = lang === 'ar' ? element.dataset.placeholderAr : element.dataset.placeholderEn;
   });
   const title = document.querySelector('[data-title-ar]');
-  document.title = title.dataset[lang === 'ar' ? 'titleAr' : 'titleEn'] + ' | KORDOBA REAL ESTATE';
+  document.title = title.dataset[lang === 'ar' ? 'titleAr' : 'titleEn'] + ' | KORTOBA REAL ESTATE';
   languageButton.textContent = lang === 'ar' ? 'EN' : 'عربي';
   menuButton.setAttribute('aria-label', lang === 'ar' ? 'فتح القائمة' : 'Open menu');
   navigation.setAttribute('aria-label', lang === 'ar' ? 'القائمة الرئيسية' : 'Main navigation');
